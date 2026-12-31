@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="Uma pequena surpresa musical para Gatha.">
+  <title>Nossa trilha | Para Gatha</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="hero" id="topo">
+    <div class="tag">✦ lado a — nossa amizade ✦</div>
+    <h1>Oi, Gatha! Tudo bem?</h1>
+    <p class="hero-copy">Essa surpresa é feita de músicas, risadas, conversas aleatórias e momentos que merecem replay.</p>
+    <a class="primary-button" href="#inicio">Tocar a surpresa <span>▶</span></a>
+    <button class="hero-player" id="musicPlayer" type="button" aria-label="Tocar Rises the Moon">
+      <div class="vinyl" aria-hidden="true"><span></span></div>
+      <div class="track">
+        <small>PLAYING NOW</small>
+        <strong>Rises the Moon</strong>
+        <span>Liana Flores · 2027</span>
+      </div>
+      <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </button>
+    <audio id="friendshipMusic" preload="metadata" src="assets/music/rises the moon - Liana Flores.mp3"></audio>
+    <div class="scroll-hint">DESCE UM POUQUINHO <span>↓</span></div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section">
+      <div class="tag">✦ próxima faixa ✦</div>
+      <h2>Bem-vinda, 2027!</h2>
+      <p class="subtitle">Mais um ano começando, mais histórias pela frente e uma trilha nova para cada momento.</p>
+      <div class="countdown" id="countdown" aria-label="Contagem regressiva para 2027">
+        <div class="time"><strong id="days">00</strong><span>Dias</span></div>
+        <div class="time"><strong id="hours">00</strong><span>Horas</span></div>
+        <div class="time"><strong id="minutes">00</strong><span>Minutos</span></div>
+        <div class="time"><strong id="seconds">00</strong><span>Segundos</span></div>
+      </div>
+      <p class="quote">“Que o próximo capítulo seja ainda melhor que o anterior.”</p>
+    </section>
+
+    <section class="section">
+      <div class="tag">✦ faixa 01 · melhores momentos ✦</div>
+      <h2>Coisas que não podem faltar KKKKK</h2>
+      <p class="subtitle">Algumas frases e momentos que merecem continuar fazendo parte das nossas conversas.</p>
+      <div class="memories">
+        <article class="memory"><div class="emoji">🙄</div><p>“Tu não sabe de nada.”</p><small>Clássico das conversas KKKKK</small></article>
+        <article class="memory"><div class="emoji">🎹</div><p>“Eu tentando tocar Sparks KKKKKK.”</p><small>Um dia essa música sai perfeita!</small></article>
+        <article class="memory"><div class="emoji">😂</div><p>“Não vou mandar o vídeo.”</p><small>Tá escondendo o talento, né?</small></article>
+        <article class="memory"><div class="emoji">🎮</div><p>“Vou jogar com o Anderson.”</p><small>Aprendendo os coiso dos poder.</small></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="tag">✦ faixa 02 · lançamento ✦</div>
+      <h2>Que venham novas histórias!</h2>
+      <p class="subtitle">Que nunca faltem motivos pra rir, músicas pra descobrir, coisas novas pra aprender e conversas aleatórias pra deixar os dias mais divertidos.</p>
+      <p class="quote">“Algumas das melhores lembranças nascem de momentos que nem estavam planejados.”</p>
+    </section>
+
+    <section class="section letter-section">
+      <div class="tag">✦ uma mensagem especial ✦</div>
+      <h2>Abre quando quiser ler ❤️</h2>
+      <p class="subtitle">Preparei algumas palavras pra começar teu ano de um jeito especial.</p>
+      <button class="primary-button" id="openLetter" type="button" aria-expanded="false" aria-controls="letter">Abrir minha mensagem <span>💌</span></button>
+      <article class="letter" id="letter" hidden>
+        <h3>Feliz 2027, Gatha! ❤️</h3>
+        <p>Olha só, mais um ano chegando e eu não poderia deixar passar sem te desejar tudo de melhor!</p>
+        <p>Espero de coração que 2027 seja um ano incrível pra ti, cheio de conquistas, felicidade, saúde e novas experiências. Que tu consigas realizar teus objetivos e que nunca te faltem motivos pra sorrir.</p>
+        <p>Quero que continuem existindo nossas conversas aleatórias, nossas brincadeiras e aquelas discussões sobre quem sabe ou não sabe de nada. KKKKKKK.</p>
+        <p>Que venham mais músicas, mais tentativas de tocar Sparks, mais jogos, mais descobertas e muitas histórias pra contar.</p>
+        <p>Independentemente de como seja o ano, espero que ele seja gentil contigo. Torço muito pela tua felicidade e por tudo de bom que ainda vais conquistar.</p>
+        <p>Obrigado pelas conversas e pelos momentos compartilhados. Que nossa amizade continue crescendo e que a gente ainda tenha muitas lembranças boas pra construir.</p>
+        <p><strong>Feliz Ano Novo, Gatha!</strong> Que 2027 seja simplesmente incrível! ✨</p>
+        <p class="signature">Com carinho,<br>Hugo ❤️</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com carinho por Hugo.</p>
+    <p>Um novo ano, novas histórias. ✨</p>
+    <a href="#topo">Voltar ao início ↑</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
